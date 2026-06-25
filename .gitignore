@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.idea/
+.vscode/
+packets.csv
